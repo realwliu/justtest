@@ -23,4 +23,10 @@ public class test2:  MonoBehaviour2
 {
     
 }
+
+
+public class test2:  MonoBehaviour2
+{
+    
+}
    
